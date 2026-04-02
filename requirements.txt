@@ -1,0 +1,15 @@
+earthengine-api
+geemap
+numpy
+pandas
+scikit-learn
+xgboost
+torch
+matplotlib
+seaborn
+geopandas
+shapely
+pyproj
+rasterio
+joblib
+tqdm

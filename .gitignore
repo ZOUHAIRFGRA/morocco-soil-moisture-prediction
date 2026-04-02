@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+
+# Data & outputs
+data/raw/
+data/processed/
+data/interim/
+models/
+outputs/
+
+# IDE
+.vscode/
